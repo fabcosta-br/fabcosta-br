@@ -16,7 +16,7 @@ Atualmente, amplio minha formação em Desenvolvimento Full Stack, Data Science 
 
 Transformar problemas complexos em soluções digitais claras, úteis e capazes de gerar valor para pessoas e empresas.
 
-## 🗺️ Áreas de atuação e desenvolvimento
+## 🧭 Áreas de atuação e desenvolvimento
 
 | Área | Competências e conhecimentos |
 | --- | --- |
@@ -25,7 +25,7 @@ Transformar problemas complexos em soluções digitais claras, úteis e capazes 
 | Dados & IA | Análise de Dados, Data Science e Machine Learning |
 | Negócios | Estratégia de Produto, Inovação, Empreendedorismo e Product-Led Growth |
 
-## Minha jornada em tecnologia
+## 🗺️ Minha jornada em tecnologia
 
 Utilizo este GitHub como um espaço de aprendizado contínuo, experimentação, documentação e compartilhamento de projetos acadêmicos.
 
