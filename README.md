@@ -1,4 +1,4 @@
-# Olá, sou Fabiano Costa.
+# 👋 Olá, sou Fabiano Costa.
 
 **Senior Product Designer | CEO & Founder — UXLAND – UX Intelligence**
 
@@ -12,11 +12,11 @@ Minha atuação conecta experiência do usuário, estratégia de produto, tecnol
 
 Atualmente, amplio minha formação em Desenvolvimento Full Stack, Data Science e Inteligência Artificial, integrando novos conhecimentos técnicos à minha experiência em Design de Produtos Digitais.
 
-## Meu propósito
+## 🎯 Meu propósito
 
 Transformar problemas complexos em soluções digitais claras, úteis e capazes de gerar valor para pessoas e empresas.
 
-## Áreas de atuação e desenvolvimento
+## 🗺️ Áreas de atuação e desenvolvimento
 
 | Área | Competências e conhecimentos |
 | --- | --- |
@@ -31,7 +31,7 @@ Utilizo este GitHub como um espaço de aprendizado contínuo, experimentação, 
 
 Minha formação tecnológica complementa minha experiência em Design e amplia minha capacidade de colaborar com equipes multidisciplinares na construção de produtos digitais.
 
-## Projetos acadêmicos em destaque
+## 🎓 Projetos acadêmicos em destaque
 
 | Projeto | Descrição |
 | --- | --- |
@@ -39,7 +39,7 @@ Minha formação tecnológica complementa minha experiência em Design e amplia 
 | [Manutenção Preditiva T4](https://github.com/fabcosta-br/t4-manutencao-preditiva) | Data Science e Machine Learning aplicados à manutenção industrial. |
 | [Patas da Ilha — Pet Shop](https://github.com/fabcosta-br/patas-da-ilha-pet-shop) | Desenvolvimento de uma landing page responsiva com foco em experiência e acessibilidade. |
 
-## Desafios para 2027
+## 🚀 Desafios para 2027
 
 - Consolidar a convergência entre Design, Tecnologia e Negócios.
 - Aplicar Data Science e IA à estratégia de produtos digitais.
@@ -47,9 +47,9 @@ Minha formação tecnológica complementa minha experiência em Design e amplia 
 - Desenvolver projetos orientados por dados e evidências.
 - Contribuir para a construção de produtos digitais de maior valor.
 
-## Vamos nos conectar?
+## 🤝 Vamos nos conectar?
 
-[LinkedIn](https://www.linkedin.com/in/fabianorodrigocosta/) · [Portfolio LAB](https://portfolio.fabiano-rodrigo-costa.workers.dev/)
+[LinkedIn](https://www.linkedin.com/in/fabianorodrigocosta/)
 
 Grande Florianópolis, Santa Catarina — Brasil.
 
