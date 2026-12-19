@@ -8,13 +8,15 @@ DESIGN · TECHNOLOGY · BUSINESS
 
 Sou Product Designer com mais de 15 anos de trajetória multidisciplinar em Design, comunicação, branding e desenvolvimento de soluções orientadas às necessidades das pessoas e dos negócios.
 
-Minha atuação conecta experiência do usuário, estratégia de produto, tecnologia e inovação.
+Minha atuação conecta experiência do usuário, estratégia de produto, tecnologia e inovação. Trabalho com equipes de produto e engenharia para transformar o que aprendemos na pesquisa em decisões sobre o que construir e como testar.
 
 Atualmente, amplio minha formação em Desenvolvimento Full Stack, Data Science e Inteligência Artificial, integrando novos conhecimentos técnicos à minha experiência em Design de Produtos Digitais.
 
+[![Baixar currículo em PDF](https://img.shields.io/badge/Baixar%20curr%C3%ADculo-PDF-1F883D?style=for-the-badge)](https://github.com/fabcosta-br/fabcosta-br/releases/download/curriculo-v1.2/CV_Fabiano_Costa_V1.2.pdf)
+
 ## 🎯 Meu propósito
 
-Transformar problemas complexos em soluções digitais claras, úteis e capazes de gerar valor para pessoas e empresas.
+Transformar problemas complexos em soluções digitais claras, úteis e capazes de gerar valor para pessoas e empresas. Pra mim, isso começa por entender onde a experiência trava, o que vale resolver primeiro e como testar uma solução antes de investir nela. O objetivo é facilitar a vida de quem usa e ajudar a equipe a tomar decisões melhores com o que aprende.
 
 ## 🧭 Áreas de atuação e desenvolvimento
 
